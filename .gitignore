@@ -1,0 +1,14 @@
+# Compiled files
+*.o
+*.out
+mysh
+
+# Logs
+*.log
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
