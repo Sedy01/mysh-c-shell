@@ -108,5 +108,5 @@ This project is not meant to replace a real shell like Bash or Zsh. The goal was
 
 The most interesting parts for me were process creation, pipes, background jobs, variables, and socket communication.
 
-This project is still a work in progress and I plan on adding more features/fixing any known bugs.o
+This project is still a work in progress and I plan on adding more features/fixing any known bugs.
 
